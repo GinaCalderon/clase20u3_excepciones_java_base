@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python -u validar-excepciones.py",
+            "command": "py -u validar-excepciones.py",
             "timeout": 10
           }
         ]
