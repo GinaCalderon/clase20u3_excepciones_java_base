@@ -1,0 +1,16 @@
+{
+  "validar-excepciones": {
+    "PreToolUse": [
+      {
+        "matcher": "edit_file|write_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -u validar-excepciones.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
